@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('operations', function (Blueprint $table) {
             $table->id();
-            $table->decimal('num1', 5, 2); // Máx 3 dígitos enteros + 2 decimales (ej: 999.99)
+            $table->decimal('num1', 5, 2); // Máx 5 dígitos enteros + 2 decimales (ej: 999.99)
             $table->string('operator', 1); // +, -, *, /
             $table->decimal('num2', 5, 2); // Máx 3 dígitos enteros + 2 decimales
             $table->decimal('result', 8, 2)->nullable(); // Resultado puede ser mayor (999.99 * 999.99)
